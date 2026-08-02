@@ -64,8 +64,8 @@ object RenderHelper {
             .setNormal(matrix, normal.x.toFloat(), normal.y.toFloat(), normal.z.toFloat())
             .setColor(color)
             .setLineWidth(lineWidth)
-        */
-        //? } else {
+        
+        *///? } else {
         context.submitNodeCollector().submitCustomGeometry(
             context.poseStack(), RenderTypes.LINES_TRANSLUCENT, SubmitNodeCollector.CustomGeometryRenderer { pose, vertexConsumer ->
                 vertexConsumer.addVertex(pose, pos1.x.toFloat(), pos1.y.toFloat(), pos1.z.toFloat())

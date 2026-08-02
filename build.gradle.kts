@@ -2,11 +2,10 @@
 plugins {
     idea
     java
-    kotlin("jvm") version "2.4.0"
+    kotlin("jvm") version "2.4.10"
     id("dev.kikugie.loom-back-compat")
-    id("com.gradleup.shadow") version "9.3.1"
+    id("com.gradleup.shadow") version "9.6.1"
 }
-group = "de.steingaming"
 version = "${property("mod.version")}+${sc.current.version}"
 project.base.archivesName = property("mod.id") as String
 
@@ -66,13 +65,15 @@ dependencies {
     minecraft("com.mojang:minecraft:${sc.current.version}")
     loomx.applyMojangMappings()
     modImplementation("net.fabricmc:fabric-loader:${property("deps.fabric_loader")}")
-    modImplementation("net.fabricmc:fabric-language-kotlin:1.13.12+kotlin.2.4.0")
+    modImplementation("net.fabricmc:fabric-language-kotlin:1.13.13+kotlin.2.4.10")
     modImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
     shadowModImpl("org.notenoughupdates.moulconfig:modern-${sc.current.version}:${project.property("moulconfig.version")}")
     modImplementation("maven.modrinth:modmenu:${project.property("modmenu_version")}-fabric,${sc.current.version}")
     modImplementation("net.hypixel:mod-api:1.0.2")
     //modImplementation("net.fabricmc.fabric-api:fabric-api:${property("deps.fabric_api")}")
     fapi("fabric-lifecycle-events-v1", "fabric-resource-loader-v0", "fabric-content-registries-v0", "fabric-command-api-v2", "fabric-sound-api-v1", "fabric-renderer-api-v1", "fabric-rendering-v1", "fabric-content-registries-v0", "fabric-registry-sync-v0")
+    if (sc.current.version >= "26.1")
+        fapi("fabric-block-getter-api-v2", "fabric-data-attachment-api-v1", "fabric-item-api-v1", "fabric-block-api-v1")
 }
 
 loom {

@@ -22,8 +22,8 @@ object ChatHelper {
         //? if >= 26.2 {
         Minecraft.getInstance().gui.hud.chat.addServerSystemMessage(
         //? } else if >= 26.1 {
-        //Minecraft.getInstance().gui.chat.addServerSystemMessage(
-        //?} else
+        /*Minecraft.getInstance().gui.chat.addServerSystemMessage(
+        *///?} else
         //Minecraft.getInstance().gui.chat.addMessage(
             msg
         )
