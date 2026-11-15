@@ -31,9 +31,9 @@ repositories {
     maven("https://maven.terraformersmc.com/") {
         name = "Terraformers"
     }*/
-    maven("https://repo.steingaming.de/releases/") {
+    /*maven("https://repo.steingaming.de/releases/") {
         name = "NEU-custom"
-    }
+    }*/
     maven("https://repo.hypixel.net/repository/Hypixel") {
         name = "Hypixel"
     }
@@ -47,7 +47,7 @@ repositories {
             includeGroup("maven.modrinth")
         }
     }
-    //maven("https://maven.notenoughupdates.org/releases/")
+    maven("https://maven.notenoughupdates.org/releases/")
 }
 val shadowModImpl by configurations.creating {
     configurations.modImplementation.get().extendsFrom(this)
@@ -124,6 +124,10 @@ tasks {
 
         val mixinJava = "JAVA_${requiredJava.majorVersion}"
         filesMatching("*.mixins.json") { expand("java" to mixinJava) }
+    }
+
+    jar {
+        archiveClassifier.set("plain")
     }
 
     if (sc.eval(minecraft, "<=1.21.11")) {
