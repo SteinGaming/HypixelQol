@@ -27,7 +27,7 @@ object Fastleap: Feature {
     data class LeapData(val name: String, val time: Long)
 
     val scope = CoroutineScope(Dispatchers.Default)
-    val LEAP_REGEX = Regex("(Infini[lL]eap|Spirit Leap)")
+    val LEAP_REGEX = Regex("(Infini[lL]eap™?|Spirit Leap)")
     val S1 = AABB(113.0, 160.0, 48.0, 89.0, 100.0, 122.0)
     val S2 = AABB(91.0, 160.0, 145.0, 19.0, 100.0, 121.0)
     val S3 = AABB(-6.0, 160.0, 123.0, 19.0, 100.0, 50.0)
