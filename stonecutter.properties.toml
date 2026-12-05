@@ -35,3 +35,11 @@ deps.fabric_api = "0.152.2+26.2"
 
 moulconfig.version = "4.7.2"
 modmenu_version = "20.0.1"
+["26.3"]
+mod.mc_compat = "~26.3"
+mod.mc_releases = ["26.3"]
+
+deps.fabric_api = "0.166.2+26.3"
+
+moulconfig.version = "4.8.0"
+modmenu_version = "21.0.1"

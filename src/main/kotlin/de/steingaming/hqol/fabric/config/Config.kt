@@ -30,7 +30,10 @@ class Config: MoulConfig() {
             HypixelQolFabric.INSTANCE.configManager.save()
         }
         ClientTickEvents.START_CLIENT_TICK.register {
-            val isPressed = InputConstants.isKeyDown(Minecraft.getInstance().window, 256)
+            //? if <= 26.2
+            //val isPressed = InputConstants.isKeyDown(Minecraft.getInstance().window, 256)
+            //?else
+            val isPressed = InputConstants.isKeyDown(256)
             if (isPressed && prevTickScreen is MoulConfigScreenComponent) {
                 val moulScreen = prevTickScreen as MoulConfigScreenComponent
                 val editor = (moulScreen.guiContext.root as GuiElementComponent).element as MoulConfigEditor<*>

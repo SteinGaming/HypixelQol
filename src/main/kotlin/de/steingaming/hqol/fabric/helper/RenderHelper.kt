@@ -19,12 +19,14 @@ import net.minecraft.world.phys.Vec3
 // Most of the code here is very much inspired by SkyHanni, as getting the camera to sync to the actual location
 // is somehow hard?
 object RenderHelper {
-    var tickCounter: DeltaTracker? = null
+    //? if < 26.3 {
+    /*var tickCounter: DeltaTracker? = null
     @JvmStatic
     fun beginRender(tickCounter: DeltaTracker) {
         this.tickCounter = tickCounter
     }
-
+    *///?} else
+    val tickCounter = Minecraft.getInstance().deltaTracker
     fun exactLocation(entity: Entity, partialTicks: Float): Vec3 {
         if (!entity.isAlive) return entity.position()
         val x = entity.xOld + (entity.x - entity.xOld) * partialTicks

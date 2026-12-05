@@ -18,6 +18,7 @@ val requiredJava = when {
 }
 val minecraft = sc.current.version
 val accesswidener = when {
+    stonecutter.eval(minecraft, ">=26.3") -> "26.3.accesswidener"
     stonecutter.eval(minecraft, ">=26.2") -> "26.2.accesswidener"
     stonecutter.eval(minecraft, ">=26.1") -> "26.1.accesswidener"
     stonecutter.eval(minecraft, ">=1.21.11") -> "1.21.11.accesswidener"

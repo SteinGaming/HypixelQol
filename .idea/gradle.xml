@@ -5,17 +5,17 @@
     <option name="linkedExternalProjectsSettings">
       <GradleProjectSettings>
         <option name="externalProjectPath" value="$PROJECT_DIR$" />
-        <option name="gradleJvm" value="jbr-25" />
+        <option name="gradleJvm" value="openjdk-27 (7)" />
         <option name="modules">
           <set>
             <option value="$PROJECT_DIR$" />
             <option value="$PROJECT_DIR$/versions/1.21.11" />
             <option value="$PROJECT_DIR$/versions/26.1" />
             <option value="$PROJECT_DIR$/versions/26.2" />
+            <option value="$PROJECT_DIR$/versions/26.3" />
           </set>
         </option>
         <option name="resolveExternalAnnotations" value="true" />
-        <option name="myGradleHome" value="/usr/share/java/gradle" />
       </GradleProjectSettings>
     </option>
   </component>

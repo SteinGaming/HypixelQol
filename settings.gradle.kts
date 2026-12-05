@@ -20,14 +20,14 @@ pluginManagement {
 }
 
 plugins {
-    id("dev.kikugie.stonecutter") version "0.9.7"
-    id("dev.kikugie.loom-back-compat") version "0.4.1"
+    id("dev.kikugie.stonecutter") version "0.10"
+    id("dev.kikugie.loom-back-compat") version "0.4.3"
 }
 
 stonecutter {
     create(rootProject) {
         // See https://stonecutter.kikugie.dev/wiki/start/#choosing-minecraft-versions
-        versions("1.21.11", "26.1", "26.2")
+        versions("1.21.11", "26.1", "26.2", "26.3")
         vcsVersion = "26.2"
     }
 }
